@@ -9,13 +9,13 @@
     "play": "tsx src/solver.ts",
     "play:quiet": "cross-env HEADLESS=true tsx src/solver.ts",
     "build:vectors": "tsx scripts/build-vectors.ts",
-    "typecheck": "tsc --noEmit"
+    "type-check": "tsc --noEmit"
   },
   "dependencies": {
-    "playwright": "1.65.0"
+    "playwright": "1.65.1"
   },
   "devDependencies": {
-    "@tsconfig/node26": "26.0.1",
+    "@tsconfig/node26": "26.0.2",
     "@types/node": "26.6.6",
     "@typescript/native": "npm:typescript@7.0.2",
     "cross-env": "10.1.0",
